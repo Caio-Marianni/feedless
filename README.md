@@ -68,3 +68,13 @@ src/
 
 YouTube e Instagram mudam o HTML com frequencia. Se algo parar de ser
 escondido, ajuste os seletores em [`src/config/sites.ts`](src/config/sites.ts).
+
+Como conferir um seletor: abra o site, F12 -> Console, e rode
+`document.querySelectorAll('<seletor>').length`. Se der `0`, o markup mudou.
+
+### Historico de mudancas de markup
+
+- **jun/2026 — YouTube:** Shorts migraram para o componente
+  `ytm-shorts-lockup-view-model`, dentro de `grid-shelf-view-model`. Os
+  seletores antigos (`ytd-reel-shelf-renderer`, `ytd-rich-item-renderer`)
+  pararam de bater e viraram fallback.

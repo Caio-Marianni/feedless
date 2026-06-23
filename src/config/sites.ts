@@ -5,15 +5,21 @@
 export const SELECTORS = {
   youtube: {
     hide: [
-      // Shorts shelf on the home feed (whole section to avoid empty gaps).
+      // Whole section wrapping a Shorts shelf (home, search, subscriptions).
+      // Hiding the section avoids an empty box with a leftover "Shorts" title.
+      "ytd-item-section-renderer:has(ytm-shorts-lockup-view-model)",
+      "ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model)",
+      // The Shorts carousel itself (new lockup markup, late-2024+).
+      "grid-shelf-view-model:has(ytm-shorts-lockup-view-model)",
+      // Individual Shorts cards mixed into grids / search (new + old markup).
+      "ytm-shorts-lockup-view-model",
+      'ytd-rich-item-renderer:has(a[href^="/shorts/"])',
+      // Old shelf markup, kept as fallback for older YouTube clients.
       "ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts])",
-      // Shorts shelf in subscriptions / search results.
       "ytd-reel-shelf-renderer",
       // Shorts entry in the left sidebar (full and collapsed).
       'ytd-guide-entry-renderer:has(a[title="Shorts"])',
-      'ytd-mini-guide-entry-renderer:has(a[title="Shorts"])',
-      // Individual Shorts cards mixed into grids.
-      'ytd-rich-item-renderer:has(a[href^="/shorts/"])'
+      'ytd-mini-guide-entry-renderer:has(a[title="Shorts"])'
     ]
   },
   instagram: {
