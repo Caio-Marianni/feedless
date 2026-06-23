@@ -1,6 +1,7 @@
 export interface YouTubeSettings {
   enabled: boolean;
   redirectShortsToWatch: boolean;
+  blockVideoAds: boolean;
 }
 
 export interface InstagramSettings {
@@ -19,7 +20,7 @@ export interface Settings {
 }
 
 export const defaultSettings: Settings = {
-  youtube: { enabled: true, redirectShortsToWatch: true },
+  youtube: { enabled: true, redirectShortsToWatch: true, blockVideoAds: true },
   instagram: { enabled: true, blockReelsFeed: true },
   adblock: { enabled: true }
 };

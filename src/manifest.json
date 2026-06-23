@@ -6,7 +6,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "feedless@local",
-      "strict_min_version": "121.0",
+      "strict_min_version": "128.0",
       "data_collection_permissions": {
         "required": ["none"]
       }
@@ -33,6 +33,12 @@
       "matches": ["*://*.youtube.com/*"],
       "js": ["content/youtube.js"],
       "run_at": "document_start"
+    },
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content/youtube-block-ads.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
     },
     {
       "matches": ["*://*.instagram.com/*"],

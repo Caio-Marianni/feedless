@@ -9,6 +9,7 @@ const buildOptions = {
   entryPoints: {
     "background/index": "src/background/index.ts",
     "content/youtube": "src/content/youtube.ts",
+    "content/youtube-block-ads": "src/content/youtube-block-ads.ts",
     "content/instagram": "src/content/instagram.ts",
     "content/adblock": "src/content/adblock-cosmetics.ts",
     "popup/popup": "src/popup/popup.ts"

@@ -20,6 +20,7 @@ async function init(): Promise<void> {
 
   bindToggle("yt-enabled", (s) => s.youtube.enabled, (s, v) => (s.youtube.enabled = v), settings);
   bindToggle("yt-redirect", (s) => s.youtube.redirectShortsToWatch, (s, v) => (s.youtube.redirectShortsToWatch = v), settings);
+  bindToggle("yt-video-ads", (s) => s.youtube.blockVideoAds, (s, v) => (s.youtube.blockVideoAds = v), settings);
   bindToggle("ig-enabled", (s) => s.instagram.enabled, (s, v) => (s.instagram.enabled = v), settings);
   bindToggle("ig-block", (s) => s.instagram.blockReelsFeed, (s, v) => (s.instagram.blockReelsFeed = v), settings);
   bindToggle("ab-enabled", (s) => s.adblock.enabled, (s, v) => (s.adblock.enabled = v), settings);
