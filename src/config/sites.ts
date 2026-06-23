@@ -18,8 +18,13 @@ export const SELECTORS = {
   },
   instagram: {
     hide: [
-      // "Reels" link in the left navigation.
-      'a[href="/reels/"]'
+      // "Reels" link in the left navigation AND the Reels tab on profile pages
+      // (/username/reels/). The $= covers both since "/reels/" ends with "/reels/".
+      'a[href$="/reels/"]',
+      // Reels shelf injected into the home feed (data-testid set by Instagram's React).
+      'div[data-testid="reels-tray"]',
+      // Reels section header + shelf on the Explore page.
+      'div[data-testid="explore-reels"]',
     ]
   }
 } as const;
