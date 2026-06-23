@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="title">Feedless</h1>
+      <p class="subtitle">Menos rolagem, mais foco.</p>
+    </header>
+
+    <section class="site">
+      <h2 class="site__name">YouTube</h2>
+      <label class="toggle">
+        <input type="checkbox" id="yt-enabled" />
+        <span>Esconder Shorts</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="yt-redirect" />
+        <span>Abrir Shorts no player normal</span>
+      </label>
+    </section>
+
+    <section class="site">
+      <h2 class="site__name">Instagram</h2>
+      <label class="toggle">
+        <input type="checkbox" id="ig-enabled" />
+        <span>Esconder Reels</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="ig-block" />
+        <span>Bloquear pagina de Reels</span>
+      </label>
+    </section>
+
+    <section class="site">
+      <h2 class="site__name">Anuncios</h2>
+      <label class="toggle">
+        <input type="checkbox" id="ab-enabled" />
+        <span>Bloquear anuncios e rastreadores</span>
+      </label>
+    </section>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

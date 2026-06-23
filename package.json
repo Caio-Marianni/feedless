@@ -1,0 +1,25 @@
+{
+  "name": "feedless",
+  "version": "0.1.0",
+  "description": "Extensao Firefox que bloqueia distracoes como YouTube Shorts e Instagram Reels.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "dev": "npm run build && web-ext run --source-dir dist",
+    "package": "npm run build && web-ext build --source-dir dist --artifacts-dir web-ext-artifacts --overwrite-dest"
+  },
+  "devDependencies": {
+    "@types/webextension-polyfill": "^0.12.1",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "web-ext": "^8.3.0"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-webextension": "^2.18.0",
+    "@ghostery/adblocker-webextension-cosmetics": "^2.18.0",
+    "webextension-polyfill": "^0.12.0"
+  }
+}
